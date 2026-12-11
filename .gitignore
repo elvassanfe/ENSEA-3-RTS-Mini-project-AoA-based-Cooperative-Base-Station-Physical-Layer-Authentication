@@ -1,0 +1,14 @@
+# Virtual environment & Python cache
+venv/
+__pycache__/
+*.pyc
+
+# Raw Massive MIMO datasets (multi-GB)
+ULA_lab_LoS/
+DIS_lab_LoS/
+nomadic_dataset/
+ultra_dense/
+*.zip
+
+# Reference papers & assignment PDF
+*.pdf
