@@ -1,0 +1,8 @@
+﻿{
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/01_loading_geometry",
+        "${workspaceFolder}/02_calibration",
+        "${workspaceFolder}/03_music",
+        "${workspaceFolder}/04_authentication_fusion"
+    ]
+}
